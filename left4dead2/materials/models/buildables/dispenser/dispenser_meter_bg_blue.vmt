@@ -1,0 +1,9 @@
+"UnlitGeneric"
+{
+	"$baseTexture" "models\buildables\dispenser\dispenser_meter_bg_blue"
+$color2 "[.6 .6 .6]"
+
+$envmap env_cubemap
+$envmaptint "[.5 .5 .5]"
+}
+

@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+    "$basetexture" "vgui/white"
+    "$color2" "{ 155 48 38 }"
+    "$model" "1"
+}

@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+ "$basetexture" "models/buildables/sentry2/sentry2"
+ "$model" "1"
+}

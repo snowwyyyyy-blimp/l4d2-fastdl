@@ -1,0 +1,7 @@
+particles_manifest
+{
+    "file" "!particles/tf2_sentry_muzzle_flash.pcf"
+    "file" "!particles/tf2_sentry_bullet_tracers.pcf"
+    "file" "!particles/tf2_sentry_rockettrail.pcf"
+    "file" "!particles/buildingdamage.pcf"
+}

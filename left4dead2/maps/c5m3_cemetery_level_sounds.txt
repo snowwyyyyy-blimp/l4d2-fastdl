@@ -1,0 +1,635 @@
+// TF2 Sentry experimental c5m3_cemetery per-map sound definitions.
+// Keeps stock L4D2 global sound manifest untouched.
+// Multiple script names to permit sample overlap.
+"TF2SentryAL.Fire1Voice0"
+{
+    "channel" "CHAN_WEAPON"
+    "soundlevel" "SNDLVL_94dB"
+    "volume" "1.0"
+    "pitch" "PITCH_NORM"
+    "wave" "tf2_sentry/sentry_shoot_3d_0.mp3"
+}
+
+"TF2SentryAL.Fire1Voice1"
+{
+    "channel" "CHAN_WEAPON"
+    "soundlevel" "SNDLVL_94dB"
+    "volume" "1.0"
+    "pitch" "PITCH_NORM"
+    "wave" "tf2_sentry/sentry_shoot_3d_1.mp3"
+}
+
+"TF2SentryAL.Fire1Voice2"
+{
+    "channel" "CHAN_WEAPON"
+    "soundlevel" "SNDLVL_94dB"
+    "volume" "1.0"
+    "pitch" "PITCH_NORM"
+    "wave" "tf2_sentry/sentry_shoot_3d_2.mp3"
+}
+
+"TF2SentryAL.Fire1Voice3"
+{
+    "channel" "CHAN_WEAPON"
+    "soundlevel" "SNDLVL_94dB"
+    "volume" "1.0"
+    "pitch" "PITCH_NORM"
+    "wave" "tf2_sentry/sentry_shoot_3d_3.mp3"
+}
+
+"TF2SentryAL.Fire1Voice4"
+{
+    "channel" "CHAN_WEAPON"
+    "soundlevel" "SNDLVL_94dB"
+    "volume" "1.0"
+    "pitch" "PITCH_NORM"
+    "wave" "tf2_sentry/sentry_shoot_3d_4.mp3"
+}
+
+"TF2SentryAL.Fire1Voice5"
+{
+    "channel" "CHAN_WEAPON"
+    "soundlevel" "SNDLVL_94dB"
+    "volume" "1.0"
+    "pitch" "PITCH_NORM"
+    "wave" "tf2_sentry/sentry_shoot_3d_5.mp3"
+}
+
+"TF2SentryAL.Fire1Voice6"
+{
+    "channel" "CHAN_WEAPON"
+    "soundlevel" "SNDLVL_94dB"
+    "volume" "1.0"
+    "pitch" "PITCH_NORM"
+    "wave" "tf2_sentry/sentry_shoot_3d_6.mp3"
+}
+
+"TF2SentryAL.Fire1Voice7"
+{
+    "channel" "CHAN_WEAPON"
+    "soundlevel" "SNDLVL_94dB"
+    "volume" "1.0"
+    "pitch" "PITCH_NORM"
+    "wave" "tf2_sentry/sentry_shoot_3d_7.mp3"
+}
+
+"TF2SentryAL.Fire2Voice0"
+{
+    "channel" "CHAN_WEAPON"
+    "soundlevel" "SNDLVL_94dB"
+    "volume" "1.0"
+    "pitch" "PITCH_NORM"
+    "wave" "tf2_sentry/sentry_shoot2_3d_0.mp3"
+}
+
+"TF2SentryAL.Fire2Voice1"
+{
+    "channel" "CHAN_WEAPON"
+    "soundlevel" "SNDLVL_94dB"
+    "volume" "1.0"
+    "pitch" "PITCH_NORM"
+    "wave" "tf2_sentry/sentry_shoot2_3d_1.mp3"
+}
+
+"TF2SentryAL.Fire2Voice2"
+{
+    "channel" "CHAN_WEAPON"
+    "soundlevel" "SNDLVL_94dB"
+    "volume" "1.0"
+    "pitch" "PITCH_NORM"
+    "wave" "tf2_sentry/sentry_shoot2_3d_2.mp3"
+}
+
+"TF2SentryAL.Fire2Voice3"
+{
+    "channel" "CHAN_WEAPON"
+    "soundlevel" "SNDLVL_94dB"
+    "volume" "1.0"
+    "pitch" "PITCH_NORM"
+    "wave" "tf2_sentry/sentry_shoot2_3d_3.mp3"
+}
+
+"TF2SentryAL.Fire2Voice4"
+{
+    "channel" "CHAN_WEAPON"
+    "soundlevel" "SNDLVL_94dB"
+    "volume" "1.0"
+    "pitch" "PITCH_NORM"
+    "wave" "tf2_sentry/sentry_shoot2_3d_4.mp3"
+}
+
+"TF2SentryAL.Fire2Voice5"
+{
+    "channel" "CHAN_WEAPON"
+    "soundlevel" "SNDLVL_94dB"
+    "volume" "1.0"
+    "pitch" "PITCH_NORM"
+    "wave" "tf2_sentry/sentry_shoot2_3d_5.mp3"
+}
+
+"TF2SentryAL.Fire2Voice6"
+{
+    "channel" "CHAN_WEAPON"
+    "soundlevel" "SNDLVL_94dB"
+    "volume" "1.0"
+    "pitch" "PITCH_NORM"
+    "wave" "tf2_sentry/sentry_shoot2_3d_6.mp3"
+}
+
+"TF2SentryAL.Fire2Voice7"
+{
+    "channel" "CHAN_WEAPON"
+    "soundlevel" "SNDLVL_94dB"
+    "volume" "1.0"
+    "pitch" "PITCH_NORM"
+    "wave" "tf2_sentry/sentry_shoot2_3d_7.mp3"
+}
+
+"TF2SentryAL.Fire3Voice0"
+{
+    "channel" "CHAN_AUTO"
+    "soundlevel" "SNDLVL_94dB"
+    "volume" "1.0"
+    "pitch" "PITCH_NORM"
+    "wave" "tf2_sentry/sentry_shoot3_3d_0.mp3"
+}
+
+"TF2SentryAL.Fire3Voice1"
+{
+    "channel" "CHAN_AUTO"
+    "soundlevel" "SNDLVL_94dB"
+    "volume" "1.0"
+    "pitch" "PITCH_NORM"
+    "wave" "tf2_sentry/sentry_shoot3_3d_1.mp3"
+}
+
+"TF2SentryAL.Fire3Voice2"
+{
+    "channel" "CHAN_AUTO"
+    "soundlevel" "SNDLVL_94dB"
+    "volume" "1.0"
+    "pitch" "PITCH_NORM"
+    "wave" "tf2_sentry/sentry_shoot3_3d_2.mp3"
+}
+
+"TF2SentryAL.Fire3Voice3"
+{
+    "channel" "CHAN_AUTO"
+    "soundlevel" "SNDLVL_94dB"
+    "volume" "1.0"
+    "pitch" "PITCH_NORM"
+    "wave" "tf2_sentry/sentry_shoot3_3d_3.mp3"
+}
+
+"TF2SentryAL.Fire3Voice4"
+{
+    "channel" "CHAN_AUTO"
+    "soundlevel" "SNDLVL_94dB"
+    "volume" "1.0"
+    "pitch" "PITCH_NORM"
+    "wave" "tf2_sentry/sentry_shoot3_3d_4.mp3"
+}
+
+"TF2SentryAL.Fire3Voice5"
+{
+    "channel" "CHAN_AUTO"
+    "soundlevel" "SNDLVL_94dB"
+    "volume" "1.0"
+    "pitch" "PITCH_NORM"
+    "wave" "tf2_sentry/sentry_shoot3_3d_5.mp3"
+}
+
+"TF2SentryAL.Fire3Voice6"
+{
+    "channel" "CHAN_AUTO"
+    "soundlevel" "SNDLVL_94dB"
+    "volume" "1.0"
+    "pitch" "PITCH_NORM"
+    "wave" "tf2_sentry/sentry_shoot3_3d_6.mp3"
+}
+
+"TF2SentryAL.Fire3Voice7"
+{
+    "channel" "CHAN_AUTO"
+    "soundlevel" "SNDLVL_94dB"
+    "volume" "1.0"
+    "pitch" "PITCH_NORM"
+    "wave" "tf2_sentry/sentry_shoot3_3d_7.mp3"
+}
+
+"TF2SentryLocal.S0"
+{
+    "channel" "CHAN_AUTO"
+    "soundlevel" "SNDLVL_76dB"
+    "volume" "1.0"
+    "pitch" "PITCH_NORM"
+    "wave" "tf2_sentry/sentry_empty_test.mp3"
+}
+
+"TF2SentryLocal.S1"
+{
+    "channel" "CHAN_AUTO"
+    "soundlevel" "SNDLVL_76dB"
+    "volume" "1.0"
+    "pitch" "PITCH_NORM"
+    "wave" "tf2_sentry/sentry_finish.mp3"
+}
+
+"TF2SentryLocal.S2"
+{
+    "channel" "CHAN_AUTO"
+    "soundlevel" "SNDLVL_76dB"
+    "volume" "1.0"
+    "pitch" "PITCH_NORM"
+    "wave" "tf2_sentry/sentry_move_long1.mp3"
+}
+
+"TF2SentryLocal.S3"
+{
+    "channel" "CHAN_AUTO"
+    "soundlevel" "SNDLVL_76dB"
+    "volume" "1.0"
+    "pitch" "PITCH_NORM"
+    "wave" "tf2_sentry/sentry_move_long2.mp3"
+}
+
+"TF2SentryLocal.S4"
+{
+    "channel" "CHAN_AUTO"
+    "soundlevel" "SNDLVL_76dB"
+    "volume" "1.0"
+    "pitch" "PITCH_NORM"
+    "wave" "tf2_sentry/sentry_move_medium1.mp3"
+}
+
+"TF2SentryLocal.S5"
+{
+    "channel" "CHAN_AUTO"
+    "soundlevel" "SNDLVL_76dB"
+    "volume" "1.0"
+    "pitch" "PITCH_NORM"
+    "wave" "tf2_sentry/sentry_move_medium2.mp3"
+}
+
+"TF2SentryLocal.S6"
+{
+    "channel" "CHAN_AUTO"
+    "soundlevel" "SNDLVL_76dB"
+    "volume" "1.0"
+    "pitch" "PITCH_NORM"
+    "wave" "tf2_sentry/sentry_move_medium3.mp3"
+}
+
+"TF2SentryLocal.S7"
+{
+    "channel" "CHAN_AUTO"
+    "soundlevel" "SNDLVL_76dB"
+    "volume" "1.0"
+    "pitch" "PITCH_NORM"
+    "wave" "tf2_sentry/sentry_move_short1.mp3"
+}
+
+"TF2SentryLocal.S8"
+{
+    "channel" "CHAN_AUTO"
+    "soundlevel" "SNDLVL_76dB"
+    "volume" "1.0"
+    "pitch" "PITCH_NORM"
+    "wave" "tf2_sentry/sentry_move_short2.mp3"
+}
+
+"TF2SentryLocal.S9"
+{
+    "channel" "CHAN_AUTO"
+    "soundlevel" "SNDLVL_76dB"
+    "volume" "1.0"
+    "pitch" "PITCH_NORM"
+    "wave" "tf2_sentry/sentry_rocket.mp3"
+}
+
+"TF2SentryLocal.S10"
+{
+    "channel" "CHAN_AUTO"
+    "soundlevel" "SNDLVL_76dB"
+    "volume" "1.0"
+    "pitch" "PITCH_NORM"
+    "wave" "tf2_sentry/sentry_scan.mp3"
+}
+
+"TF2SentryLocal.S11"
+{
+    "channel" "CHAN_AUTO"
+    "soundlevel" "SNDLVL_76dB"
+    "volume" "1.0"
+    "pitch" "PITCH_NORM"
+    "wave" "tf2_sentry/sentry_scan2.mp3"
+}
+
+"TF2SentryLocal.S12"
+{
+    "channel" "CHAN_AUTO"
+    "soundlevel" "SNDLVL_76dB"
+    "volume" "1.0"
+    "pitch" "PITCH_NORM"
+    "wave" "tf2_sentry/sentry_scan3.mp3"
+}
+
+"TF2SentryLocal.S13"
+{
+    "channel" "CHAN_AUTO"
+    "soundlevel" "SNDLVL_76dB"
+    "volume" "1.0"
+    "pitch" "PITCH_NORM"
+    "wave" "tf2_sentry/sentry_spot.mp3"
+}
+
+"TF2SentryLocal.S14"
+{
+    "channel" "CHAN_AUTO"
+    "soundlevel" "SNDLVL_76dB"
+    "volume" "1.0"
+    "pitch" "PITCH_NORM"
+    "wave" "tf2_sentry/sentry_upgrading1.mp3"
+}
+
+"TF2SentryLocal.S15"
+{
+    "channel" "CHAN_AUTO"
+    "soundlevel" "SNDLVL_76dB"
+    "volume" "1.0"
+    "pitch" "PITCH_NORM"
+    "wave" "tf2_sentry/sentry_upgrading2.mp3"
+}
+
+"TF2SentryLocal.S16"
+{
+    "channel" "CHAN_AUTO"
+    "soundlevel" "SNDLVL_76dB"
+    "volume" "1.0"
+    "pitch" "PITCH_NORM"
+    "wave" "tf2_sentry/sentry_upgrading3.mp3"
+}
+
+"TF2SentryLocal.S17"
+{
+    "channel" "CHAN_AUTO"
+    "soundlevel" "SNDLVL_76dB"
+    "volume" "1.0"
+    "pitch" "PITCH_NORM"
+    "wave" "tf2_sentry/sentry_upgrading4.mp3"
+}
+
+"TF2SentryLocal.S18"
+{
+    "channel" "CHAN_AUTO"
+    "soundlevel" "SNDLVL_76dB"
+    "volume" "1.0"
+    "pitch" "PITCH_NORM"
+    "wave" "tf2_sentry/sentry_upgrading5.mp3"
+}
+
+"TF2SentryLocal.S19"
+{
+    "channel" "CHAN_AUTO"
+    "soundlevel" "SNDLVL_76dB"
+    "volume" "1.0"
+    "pitch" "PITCH_NORM"
+    "wave" "tf2_sentry/sentry_upgrading6.mp3"
+}
+
+"TF2SentryLocal.S20"
+{
+    "channel" "CHAN_AUTO"
+    "soundlevel" "SNDLVL_76dB"
+    "volume" "1.0"
+    "pitch" "PITCH_NORM"
+    "wave" "tf2_sentry/sentry_upgrading7.mp3"
+}
+
+"TF2SentryLocal.S21"
+{
+    "channel" "CHAN_AUTO"
+    "soundlevel" "SNDLVL_76dB"
+    "volume" "1.0"
+    "pitch" "PITCH_NORM"
+    "wave" "tf2_sentry/sentry_upgrading8.mp3"
+}
+
+"TF2SentryLocal.S22"
+{
+    "channel" "CHAN_AUTO"
+    "soundlevel" "SNDLVL_76dB"
+    "volume" "1.0"
+    "pitch" "PITCH_NORM"
+    "wave" "tf2_sentry/sentry_upgrading_steam1.mp3"
+}
+
+"TF2SentryLocal.S23"
+{
+    "channel" "CHAN_AUTO"
+    "soundlevel" "SNDLVL_76dB"
+    "volume" "1.0"
+    "pitch" "PITCH_NORM"
+    "wave" "tf2_sentry/sentry_upgrading_steam2.mp3"
+}
+
+"TF2SentryLocal.S24"
+{
+    "channel" "CHAN_AUTO"
+    "soundlevel" "SNDLVL_76dB"
+    "volume" "1.0"
+    "pitch" "PITCH_NORM"
+    "wave" "tf2_sentry/sentry_upgrading_steam3.mp3"
+}
+
+"TF2SentryLocal.S25"
+{
+    "channel" "CHAN_AUTO"
+    "soundlevel" "SNDLVL_76dB"
+    "volume" "1.0"
+    "pitch" "PITCH_NORM"
+    "wave" "tf2_sentry/sentry_upgrading_steam4.mp3"
+}
+
+"TF2SentryLocal.S26"
+{
+    "channel" "CHAN_AUTO"
+    "soundlevel" "SNDLVL_76dB"
+    "volume" "1.0"
+    "pitch" "PITCH_NORM"
+    "wave" "tf2_sentry/sentry_upgrading_steam5.mp3"
+}
+
+"TF2SentryLocal.S27"
+{
+    "channel" "CHAN_AUTO"
+    "soundlevel" "SNDLVL_76dB"
+    "volume" "1.0"
+    "pitch" "PITCH_NORM"
+    "wave" "tf2_sentry/sentry_wire_connect.mp3"
+}
+
+"TF2SentryLocal.S28"
+{
+    "channel" "CHAN_AUTO"
+    "soundlevel" "SNDLVL_76dB"
+    "volume" "1.0"
+    "pitch" "PITCH_NORM"
+    "wave" "tf2_sentry/wrench_hit_build_success1.mp3"
+}
+
+"TF2SentryLocal.S29"
+{
+    "channel" "CHAN_AUTO"
+    "soundlevel" "SNDLVL_76dB"
+    "volume" "1.0"
+    "pitch" "PITCH_NORM"
+    "wave" "tf2_sentry/wrench_hit_build_success2.mp3"
+}
+
+"TF2SentryHaul.C0"
+{
+    "channel" "CHAN_AUTO"
+    "volume" "1.0"
+    "soundlevel" "SNDLVL_76dB"
+    "wave" "tf2_sentry/sentry_upgrading1_haul.mp3"
+}
+
+"TF2SentryHaul.C1"
+{
+    "channel" "CHAN_AUTO"
+    "volume" "1.0"
+    "soundlevel" "SNDLVL_76dB"
+    "wave" "tf2_sentry/sentry_upgrading_steam1_haul.mp3"
+}
+
+"TF2SentryHaul.C2"
+{
+    "channel" "CHAN_AUTO"
+    "volume" "1.0"
+    "soundlevel" "SNDLVL_76dB"
+    "wave" "tf2_sentry/sentry_upgrading4_haul.mp3"
+}
+
+"TF2SentryHaul.C3"
+{
+    "channel" "CHAN_AUTO"
+    "volume" "1.0"
+    "soundlevel" "SNDLVL_76dB"
+    "wave" "tf2_sentry/sentry_upgrading7_haul.mp3"
+}
+
+"TF2SentryHaul.C4"
+{
+    "channel" "CHAN_AUTO"
+    "volume" "1.0"
+    "soundlevel" "SNDLVL_76dB"
+    "wave" "tf2_sentry/sentry_move_short2_haul.mp3"
+}
+
+"TF2SentryHaul.C5"
+{
+    "channel" "CHAN_AUTO"
+    "volume" "1.0"
+    "soundlevel" "SNDLVL_76dB"
+    "wave" "tf2_sentry/sentry_upgrading_steam2_haul.mp3"
+}
+
+"TF2SentryHaul.C6"
+{
+    "channel" "CHAN_AUTO"
+    "volume" "1.0"
+    "soundlevel" "SNDLVL_76dB"
+    "wave" "tf2_sentry/sentry_upgrading2_haul.mp3"
+}
+
+"TF2SentryHaul.C7"
+{
+    "channel" "CHAN_AUTO"
+    "volume" "1.0"
+    "soundlevel" "SNDLVL_76dB"
+    "wave" "tf2_sentry/sentry_upgrading_steam3_haul.mp3"
+}
+
+"TF2SentryHaul.C8"
+{
+    "channel" "CHAN_AUTO"
+    "volume" "1.0"
+    "soundlevel" "SNDLVL_76dB"
+    "wave" "tf2_sentry/sentry_move_medium3_haul.mp3"
+}
+
+"TF2SentryHaul.C9"
+{
+    "channel" "CHAN_AUTO"
+    "volume" "1.0"
+    "soundlevel" "SNDLVL_76dB"
+    "wave" "tf2_sentry/sentry_upgrading5_haul.mp3"
+}
+
+"TF2SentryHaul.C10"
+{
+    "channel" "CHAN_AUTO"
+    "volume" "1.0"
+    "soundlevel" "SNDLVL_76dB"
+    "wave" "tf2_sentry/sentry_upgrading_steam4_haul.mp3"
+}
+
+"TF2SentryHaul.C11"
+{
+    "channel" "CHAN_AUTO"
+    "volume" "1.0"
+    "soundlevel" "SNDLVL_76dB"
+    "wave" "tf2_sentry/sentry_move_long2_haul.mp3"
+}
+
+"TF2SentryHaul.C12"
+{
+    "channel" "CHAN_AUTO"
+    "volume" "1.0"
+    "soundlevel" "SNDLVL_76dB"
+    "wave" "tf2_sentry/sentry_upgrading_steam5_haul.mp3"
+}
+
+"TF2SentryHaul.C13"
+{
+    "channel" "CHAN_AUTO"
+    "volume" "1.0"
+    "soundlevel" "SNDLVL_76dB"
+    "wave" "tf2_sentry/sentry_upgrading3_haul.mp3"
+}
+
+"TF2SentryHaul.C14"
+{
+    "channel" "CHAN_AUTO"
+    "volume" "1.0"
+    "soundlevel" "SNDLVL_76dB"
+    "wave" "tf2_sentry/sentry_upgrading6_haul.mp3"
+}
+
+"TF2SentryMini.Fire"
+{
+ "channel" "CHAN_AUTO"
+ "volume" "1.0"
+ "soundlevel" "SNDLVL_94dB"
+ "wave" "tf2_sentry/sentry_shoot_mini.mp3"
+}
+
+
+"TF2SentryMini.Scan"
+{
+ "channel" "CHAN_AUTO"
+ "volume" "1.0"
+ "soundlevel" "SNDLVL_70dB"
+ "pitch" "PITCH_NORM"
+ "wave" "tf2_sentry/mini_scan_hi.mp3"
+}
+
+"TF2SentryMini.Spot"
+{
+ "channel" "CHAN_AUTO"
+ "volume" "1.0"
+ "soundlevel" "SNDLVL_75dB"
+ "pitch" "PITCH_NORM"
+ "wave" "tf2_sentry/mini_spot_hi.mp3"
+}

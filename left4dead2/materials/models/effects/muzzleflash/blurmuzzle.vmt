@@ -1,0 +1,8 @@
+"UnlitGeneric"
+{
+    "$basetexture" "models/effects/muzzleflash/blurmuzzle"
+    "$model" "1"
+    "$additive" "1"
+    "$translucent" "1"
+    "$nocull" "1"
+}
