@@ -1,0 +1,5 @@
+"UnlitGeneric"
+{
+	"$basetexture" "vgui/s_panel_coach"
+	"$translucent" 1
+}
